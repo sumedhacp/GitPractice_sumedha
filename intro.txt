@@ -1,0 +1,1 @@
+I am Sumedha C P , I am learning GIT commands. I am learning how to use Git to manage versions, create branches, commit changes, and push to GitHub.
